@@ -7,3 +7,5 @@ so a client reads the body as JSON.
 ## Prerequisites
 
 Reading a handler, and running the case's test.
+
+Corrected in the live run e816cd6f: the introduction now names the service.
