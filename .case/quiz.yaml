@@ -1,0 +1,28 @@
+questions:
+  - id: which-part-states-format
+    type: multiple_choice
+    prompt: "Which part of an HTTP response states how its body is to be interpreted?"
+    knowledge_components:
+      - concept:probe-e816cd6f.content-type-media-type
+    bloom_level: KNOWLEDGE
+    choices:
+      - id: request-line
+        text: "The request line of the request that prompted it"
+      - id: header-field
+        text: "A field of the response's header section"
+      - id: body-first-line
+        text: "The first line of the response body"
+      - id: requested-path
+        text: "The path the client requested"
+    answer: header-field
+
+  - id: right-payload-wrong-answer
+    type: short_answer
+    prompt: "A response's body parses as JSON, yet a client refuses the answer. Give one reason this is possible without the payload being wrong."
+    knowledge_components:
+      - concept:probe-e816cd6f.http-header
+      - concept:probe-e816cd6f.content-type-media-type
+    bloom_level: KNOWLEDGE
+    evaluation:
+      method: ai
+      prompt_hint: "Accept any answer that identifies the message's metadata — the declared media type, carried in a header field — as something that can be wrong independently of the payload, for example a response declaring a type the client will not parse. Reject answers that blame the payload or the client's code without naming metadata."

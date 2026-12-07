@@ -1,0 +1,9 @@
+learning_objectives:
+  - knowledge_component: concept:probe-e816cd6f.content-type-media-type
+    bloom_level: APPLICATION
+    description: "Diagnose why a consumer cannot use a correct-looking answer, and repair the response so the service and its consumer agree on how the payload is to be read."
+    weight: primary
+  - knowledge_component: concept:probe-e816cd6f.http-header
+    bloom_level: COMPREHENSION
+    description: "Explain how a response's header section states metadata about its body, and why a payload can be correct while the message carrying it is not."
+    weight: secondary

@@ -1,0 +1,5 @@
+# The contract the starter source must realize (recorded before the source work exists).
+# The case's suite must contain this test, and it must fail on the starter branch.
+failing_tests:
+  - "ContentTypeTest.answers with a JSON media type"
+build_status: failing

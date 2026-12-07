@@ -1,0 +1,9 @@
+prerequisites:
+  - knowledge_component: concept:probe-e816cd6f.http-endpoint
+    bloom_level: KNOWLEDGE
+    description: "What an addressable endpoint is, and that /orders under GET is one."
+    mandatory: true
+  - knowledge_component: concept:probe-e816cd6f.route
+    bloom_level: KNOWLEDGE
+    description: "That a route binds a path and a method to the code that produces the answer."
+    mandatory: true

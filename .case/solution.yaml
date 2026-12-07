@@ -1,0 +1,3 @@
+branch: case/solution-v1.0.0
+visibility: post_completion
+notes: "Exemplar repair: the handler declares the JSON media type for the payload it already sends."

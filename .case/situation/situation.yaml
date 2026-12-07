@@ -1,0 +1,7 @@
+documents:
+  - file: 01_intro.md
+    title: "Where you are"
+    format: prose
+  - file: 02_report.md
+    title: "Ticket: the orders answer can't be read"
+    format: ticket

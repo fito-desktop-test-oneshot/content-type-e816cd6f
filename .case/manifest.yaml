@@ -1,0 +1,16 @@
+title: The response nobody can read
+type: diagnostic
+version: "1.0.0"
+status: draft
+estimated_duration_minutes: 45
+language: en
+tags: [http, content-type, debugging, kotlin]
+authors:
+  - name: Paulo Sérgio
+    email: pasemes@gmail.com
+    role: author
+created_at: "2026-12-07"
+submission:
+  method: pull_request
+  target_branch: "v1.0.0"
+  student_branch: solution

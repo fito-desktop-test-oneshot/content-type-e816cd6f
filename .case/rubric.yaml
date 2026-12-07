@@ -1,0 +1,44 @@
+criteria:
+  - id: repair-response-contract
+    title: "The answer is consumable again"
+    knowledge_component: concept:probe-e816cd6f.content-type-media-type
+    bloom_level: APPLICATION
+    weight: 60
+    levels:
+      - score: 0
+        label: "Not achieved"
+        description: "The response is still unusable: either no repair was made, or the order data was rewritten in the response's place."
+      - score: 1
+        label: "Partial"
+        description: "A repair was attempted, but the response still contradicts the payload it carries, or still fails its consumer."
+      - score: 2
+        label: "Achieved"
+        description: "The response now describes the payload it carries, a consumer accepts the answer, and the seeded test that expects a JSON media type passes."
+      - score: 3
+        label: "Exemplary"
+        description: "As achieved, and the service's other answers are unaffected — no other test in the suite regresses."
+    evaluation_method:
+      type: ai
+      prompt_hint: "Score the learner's diff and note together. Award 2 when the response's declared media type now matches the payload it carries and the seeded test passes; award 0 when the payload was changed instead of the response's declaration, or nothing was repaired. Award 3 only when no other behaviour or test regressed. Judge only how well the repair was carried out — do not credit explanation at this criterion."
+
+  - id: explain-the-separation
+    title: "Why a right payload can be a wrong answer"
+    knowledge_component: concept:probe-e816cd6f.http-header
+    bloom_level: COMPREHENSION
+    weight: 40
+    levels:
+      - score: 0
+        label: "Not achieved"
+        description: "Cannot say what a response's header section states about the body it accompanies."
+      - score: 1
+        label: "Partial"
+        description: "Names the header field involved but cannot explain how the message could be wrong while the payload was right."
+      - score: 2
+        label: "Achieved"
+        description: "Explains that the declared metadata describes the payload, and therefore can disagree with a payload that is itself correct."
+      - score: 3
+        label: "Exemplary"
+        description: "As achieved, and distinguishes representation metadata from fields that describe the request or the connection."
+    evaluation_method:
+      type: ai
+      prompt_hint: "Score the learner's written explanation alone, not their diff: does it state that a header field describes the body it accompanies, and that such a description can be wrong while the payload is correct? Award 2 only when both halves are present; award 3 only when the explanation also separates representation metadata from request- or connection-scoped fields."

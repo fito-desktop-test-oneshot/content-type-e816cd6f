@@ -1,0 +1,5 @@
+# Annotated map of the case project's files.
+# Greenfield case: the project source is planned and built outside Fito (the Plan the
+# source step), so there are no real files to annotate yet. This list is finalized at the
+# post-source re-generate, against the tree that then exists.
+artifacts: []

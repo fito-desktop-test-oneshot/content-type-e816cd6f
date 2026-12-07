@@ -1,0 +1,8 @@
+deliverables:
+  - type: code_change
+    description: "Change the service so the consumer can use the answer it receives."
+    path: "src/main/kotlin/App.kt"
+  - type: tests_passing
+    description: "The case's test suite passes."
+  - type: written_explanation
+    description: "Explain what was wrong with the response the service was sending, and how you established it from the evidence in the case."
